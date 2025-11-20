@@ -5,3 +5,7 @@ edition = "2024"
 
 [dependencies]
 moviehash = {git = "https://github.com/N1hron/moviehash.git"}
+
+[[bin]]
+name = "moviehash"
+path = "src/main.rs"
